@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\TP_MODUL3_103022400087\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4225AF39-8EA6-41A3-8F7A-05D12162CD9A}|TP_MODUL3_103022400087\\TP_MODUL3_103022400087.csproj|c:\\users\\hp\\documents\\tp_modul3_103022400087\\tp_modul3_103022400087\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{4225AF39-8EA6-41A3-8F7A-05D12162CD9A}|TP_MODUL3_103022400087\\TP_MODUL3_103022400087.csproj|solutionrelative:tp_modul3_103022400087\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{3FC62AFE-8E4C-02A1-E0AC-EF4F06782CF9}|TP_MODUL3_103022400087\\TP_MODUL3_103022400087.csproj|c:\\users\\hp\\documents\\tp_modul3_103022400087\\tp_modul3_103022400087\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FC62AFE-8E4C-02A1-E0AC-EF4F06782CF9}|TP_MODUL3_103022400087\\TP_MODUL3_103022400087.csproj|solutionrelative:tp_modul3_103022400087\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FC62AFE-8E4C-02A1-E0AC-EF4F06782CF9}|TP_MODUL3_103022400087\\TP_MODUL3_103022400087.csproj|c:\\users\\hp\\documents\\tp_modul3_103022400087\\tp_modul3_103022400087\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3FC62AFE-8E4C-02A1-E0AC-EF4F06782CF9}|TP_MODUL3_103022400087\\TP_MODUL3_103022400087.csproj|solutionrelative:tp_modul3_103022400087\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,13 +23,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\TP_MODUL3_103022400087\\TP_MODUL3_103022400087\\Form1.cs",
+              "RelativeDocumentMoniker": "TP_MODUL3_103022400087\\Form1.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\TP_MODUL3_103022400087\\TP_MODUL3_103022400087\\Form1.cs",
+              "RelativeToolTip": "TP_MODUL3_103022400087\\Form1.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T21:06:23.24Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\HP\\Documents\\TP_MODUL3_103022400087\\TP_MODUL3_103022400087\\Form1.cs",
               "RelativeDocumentMoniker": "TP_MODUL3_103022400087\\Form1.cs",
               "ToolTip": "C:\\Users\\HP\\Documents\\TP_MODUL3_103022400087\\TP_MODUL3_103022400087\\Form1.cs [Design]",
               "RelativeToolTip": "TP_MODUL3_103022400087\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-08T17:21:54.929Z",
+              "WhenOpened": "2026-03-08T22:06:53.321Z",
               "EditorCaption": " [Design]"
             }
           ]
